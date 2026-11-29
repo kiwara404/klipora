@@ -9,7 +9,7 @@ Struktur:
 - google344126db611d7a2d.html -> verifikasi Google Search Console (dipertahankan)
 
 ## Wajib diganti sebelum deploy
-Cari `GANTI-DOMAIN.com` lalu ganti dengan domain asli kamu di: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
+Domain sudah diisi `klipora-three.vercel.app`. Kalau nanti pakai domain sendiri, ganti di: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
 
 ## Deploy ke Vercel
 1. Upload semua file ke repo GitHub (pertahankan folder `api/`).
