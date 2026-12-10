@@ -26,3 +26,7 @@ Domain sudah diisi `jernih.vercel.app`. Kalau nanti pakai domain sendiri, ganti 
 - Memakai API pihak ketiga (tikwm.com). Kalau mereka berubah, edit `api/download.js`.
 - Pakai untuk video milik sendiri atau yang kreatornya mengizinkan. Hormati hak cipta.
 - Nama "Jernih" belum saya temukan dipakai produk lain, tapi cek sendiri ketersediaan domain & merek sebelum dipakai resmi.
+
+## Catatan versi iOS
+- Font: Myriad Pro di `fonts/` (Regular, Semibold, Bold). Myriad Pro adalah font berlisensi Adobe; pastikan lisensi web-nya sesuai sebelum dipakai publik/komersial.
+- Foto jadi video + musik dibuat langsung di browser (Canvas + MediaRecorder), real-time: 3 detik per foto, tab harus tetap terbuka. Di iPhone/Safari hasilnya MP4; di browser yang tidak punya encoder H.264 hasilnya WebM.
