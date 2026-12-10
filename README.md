@@ -1,4 +1,4 @@
-# Klipora (dulu SaveTok) - TikTok downloader tanpa watermark
+# Jernih (dulu Jernih, SaveTok) - TikTok downloader tanpa watermark
 
 Struktur:
 - index.html            -> halaman utama (UI baru, pratinjau otomatis, progress unduhan, riwayat, FAQ)
@@ -9,7 +9,7 @@ Struktur:
 - google344126db611d7a2d.html -> verifikasi Google Search Console (dipertahankan)
 
 ## Wajib diganti sebelum deploy
-Domain sudah diisi `klipora-three.vercel.app`. Kalau nanti pakai domain sendiri, ganti di: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
+Domain sudah diisi `jernih.vercel.app`. Kalau nanti pakai domain sendiri, ganti di: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
 
 ## Deploy ke Vercel
 1. Upload semua file ke repo GitHub (pertahankan folder `api/`).
@@ -25,4 +25,4 @@ Domain sudah diisi `klipora-three.vercel.app`. Kalau nanti pakai domain sendiri,
 ## Catatan
 - Memakai API pihak ketiga (tikwm.com). Kalau mereka berubah, edit `api/download.js`.
 - Pakai untuk video milik sendiri atau yang kreatornya mengizinkan. Hormati hak cipta.
-- Nama "Klipora" belum saya temukan dipakai produk lain, tapi cek sendiri ketersediaan domain & merek sebelum dipakai resmi.
+- Nama "Jernih" belum saya temukan dipakai produk lain, tapi cek sendiri ketersediaan domain & merek sebelum dipakai resmi.
