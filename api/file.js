@@ -15,7 +15,7 @@ export default async function handler(req) {
     try { u = new URL(q.get('url') || ''); } catch { return new Response('URL tidak valid', { status: 400 }); }
     if (u.protocol !== 'https:' || !ok(u.hostname)) return new Response('URL tidak diizinkan', { status: 400 });
 
-    const name = String(q.get('name') || 'klipora.mp4').replace(/[^\w.\-]/g, '_').slice(0, 80);
+    const name = String(q.get('name') || 'jernih.mp4').replace(/[^\w.\-]/g, '_').slice(0, 80);
     const ext = (name.split('.').pop() || '').toLowerCase();
 
     const headers = { 'User-Agent': 'Mozilla/5.0', Referer: 'https://www.tiktok.com/' };
